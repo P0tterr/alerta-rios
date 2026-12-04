@@ -120,8 +120,8 @@ Ligações (ESP32 DevKit):
 |---|---|
 | VCC | 5V (VIN) |
 | GND | GND |
-| TRIG | GPIO 5 |
-| ECHO | GPIO 18, **com divisor de tensão 1 kΩ + 2 kΩ** (o ECHO sai em 5 V) |
+| TRIG | GPIO 25 |
+| ECHO | GPIO 26, **com divisor de tensão 1 kΩ + 2 kΩ** (o ECHO sai em 5 V) |
 
 No bloco `CONFIGURE AQUI` do arquivo `.ino`, preencha o Wi-Fi, o endereço do servidor, a `API_KEY` e a `ALTURA_SENSOR_CM` (distância do sensor até o zero do rio). O passo a passo completo, com solução de erros, está em [`firmware/esp32_servidor_professor/COMO_GRAVAR.md`](firmware/esp32_servidor_professor/COMO_GRAVAR.md).
 
