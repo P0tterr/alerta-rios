@@ -1,0 +1,25 @@
+# Banco de dados e logs gerados pelo servidor
+*.db
+*.db-journal
+*.log
+servidor.log
+
+# Segredos e configuração local
+*.env
+.env*
+iniciar.sh
+
+# Arquivos compactados
+*.zip
+*.rar
+*.7z
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
